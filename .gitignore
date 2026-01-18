@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Project output
+output/
+*.mp4
+
+# Editor directories
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
